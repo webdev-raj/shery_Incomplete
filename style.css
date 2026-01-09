@@ -1,0 +1,12 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@font-face {
+    font-family: GilroyR;
+    src: url("./Assets/fonts/Gilroy-Regular.ttf");
+}
+@font-face {
+    font-family: kajiro;
+    src: url("./Assets/fonts/Kajiro\ Bold.ttf");
+}
